@@ -1,0 +1,380 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="borekler.html">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/css/bootstrap.min.css"
+        integrity="sha384-xOolHFLEh07PJGoPkLv1IbcEPTNtaed2xpHsD9ESMhqIYd0nLMwNLD69Npy4HI+N" crossorigin="anonymous">
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg navbar-light table-secondary">
+        <a class="navbar-brand ml-5" style="color: rgb(238, 159, 13);">
+            <h3>Lezzetli Sofram</h3>
+        </a>
+        <div class="collapse navbar-collapse" id="navbarNav">
+            <!-- Menü Elemanları -->
+            <ul class="navbar-nav ml-5">
+                <li class="nav-item"><a class="nav-link active" href="#">Merhaba</a></li>
+                <!-- anasayfa -->
+                <li class="nav-item"><a class="nav-link" href="tarif.html">Ana Sayfa</a></li>
+                <!-- tarif -->
+                <li class="nav-item dropdown">
+                    <a class="nav-link dropdown-toggle" href="#" id="tariflerMenu" role="button" data-toggle="dropdown"
+                        aria-haspopup="true" aria-expanded="false">
+                        Tarifler
+                    </a>
+                    <div class="dropdown-menu" aria-labelledby="tariflerMenu">
+
+            <a class="dropdown-item" href="corbalar.html">Çorba Tarifleri</a>
+
+                        <a class="dropdown-item" href="et.html">Kırmızı Et&Tavuk Tarifleri </a>
+                        <a class="dropdown-item" href="sebze.html">Sebze Tarifleri</a>
+                        <a class="dropdown-item" href="tatlı.html">Tatlı Tarifleri</a>
+
+                        <a class="dropdown-item" href="pratik.html">Pratik Tarifler</a>
+                    </div>
+                </li>
+                <!-- corba -->
+                <li class="nav-item dropdown">
+                    <a class="nav-link dropdown-toggle" href="#" id="corbalarMenu" role="button" data-toggle="dropdown"
+                        aria-haspopup="true" aria-expanded="false">
+                        Çorbalar
+                    </a>
+                    <div class="dropdown-menu" aria-labelledby="corbalarMenu">
+                        <a class="dropdown-item" href="kıvamlıcorba.html">Kıvamlı Çorbalar</a>
+                        <a class="dropdown-item" href="taneliçorba.html">Taneli Çorbalar</a>
+                        <a class="dropdown-item" href="özelcorbalar.html">Özel Çorbalar</a>
+                    </div>
+                </li>
+                <!-- zzeytinyaglılar -->
+                <li class="nav-item"><a class="nav-link " href="zeytinyaglı.html">Zeytinyağlılar</a></li>
+                <!-- mezesalatalar -->
+                <li class="nav-item"><a class="nav-link " href="salata&meze.html">Meze&Salatalar</a></li>
+                <!-- Hamurisleri -->
+                <li class="nav-item dropdown">
+                    <a class="nav-link dropdown-toggle" href="#" id="Hamurisleri" role="button" data-toggle="dropdown"
+                        aria-haspopup="true" aria-expanded="false">
+                        Hamur İşleri
+                    </a>
+                    <div class="dropdown-menu" aria-labelledby="Hamurisleri">
+                        <a class="dropdown-item" href="borekler.html">Börekler</a>
+                        <a class="dropdown-item" href="borekler.html">Poğaça&Açma</a>
+                        <a class="dropdown-item" href="borekler.html">Kandil Simitleri</a>
+                        <a class="dropdown-item" href="borekler.html">Galeta</a>
+                        <a class="dropdown-item" href="borekler.html">Tuzlu Kurabiyeler</a>
+                    </div>
+                </li>
+                <!-- tatlılar -->
+                <li class="nav-item dropdown">
+                    <a class="nav-link dropdown-toggle" href="#" id="tatlılar" role="button" data-toggle="dropdown"
+                        aria-haspopup="true" aria-expanded="false">
+                        Tatlılar
+                    </a>
+                    <div class="dropdown-menu" aria-labelledby="tatlılar">
+                        <a class="dropdown-item" href="tatlılar.html">Sütlü Tatlılar</a>
+                        <a class="dropdown-item" href="tatlılar.html">Şerbetli Tatlılar</a>
+                        <a class="dropdown-item" href="tatlılar.html">Kekler ve Muffinler</a>
+                        <a class="dropdown-item" href="tatlılar.html">Kurabiyeler</a>
+                        <a class="dropdown-item" href="tatlılar.html">Cheescake</a>
+                    </div>
+                </li>
+            </ul>
+        </div>
+        <form class=" d-flex ms-auto " style="width: 500px;">
+            <input class="form-control me-5" type="search " placeholder="Sofrandan Lezzet" aria-label="Sofrandan Lezzet"
+                style="margin-right: 15px;">
+            <button class="btn btn-outline-warning" type="submit" style="margin-right: 55px;">Ara</button>
+        </form>
+    </nav>
+
+  <div class="container mt-4">
+ <div style="color: orange;" class="mb-4">
+    <h4 class="font-weight-bold">Hamur İşlerimizden Dolu Dolu Çeşitler</h4>
+  </div>
+    <div class="row">
+        <div class="card-deck">
+  <div class="card col-mb-4">
+    <img src="sigara-boregi.jpg" class="card-img-top" alt="..." >
+    <div class="card-body">
+        (1217 YORUM) 4.5⭐
+      <h6 class="card-title">Sigara Böreği</h6>
+    </div>
+  </div>
+  <div class="card">
+    <img src="uskup-boreg.jpg" class="card-img-top" alt="...">
+    <div class="card-body">
+        (14 YORUM) 1.5⭐
+      <h6 class="card-title">Üsküp Böreği</h6>
+    </div>
+  </div>
+  <div class="card">
+    <img src="sebzelikrep-borek.jpg" class="card-img-top" alt="...">
+    <div class="card-body">
+        (174 YORUM) 2.5⭐
+      <h6 class="card-title">Sebzeli Krep Börek</h6>
+    </div>
+  </div>
+    <div class="card">
+    <img src="kabakligul-boregi.jpg" class="card-img-top" alt="...">
+    <div class="card-body">
+        (2007 YORUM) 5 ⭐
+      <h6 class="card-title">Kabaklı Gül Böreği</h6>
+    
+    </div>
+  </div>
+   <div class="card">
+    <img src="tavada-pacanga-boregi.jpg" class="card-img-top" alt="...">
+    <div class="card-body">
+        (8756 YORUM) 5 ⭐
+      <h6 class="card-title">Tavada Paçanga Böreği</h6>
+    
+    </div>
+  </div>
+</div>
+    </div>
+</div>
+
+
+<div class="container mt-4">
+
+    <div class="row">
+        <div class="card-deck">
+  <div class="card col-mb-4">
+    <img src="avci-boregi.jpg" class="card-img-top" alt="..." >
+    <div class="card-body">
+        (941 YORUM) 4.1⭐
+      <h6 class="card-title">Avcı Böreği</h6>
+    </div>
+  </div>
+  <div class="card">
+    <img src="peynirli-borek.jpg" class="card-img-top" alt="...">
+    <div class="card-body">
+        (328 YORUM) 3.9⭐
+      <h6 class="card-title">Peynirli Börek</h6>
+    </div>
+  </div>
+  <div class="card">
+    <img src="ispanakli-borek.jpg" class="card-img-top" alt="...">
+    <div class="card-body">
+        (874 YORUM) 4.5⭐
+      <h6 class="card-title">Ispanaklı Börek</h6>
+    </div>
+  </div>
+    <div class="card">
+    <img src="sac-borek.jpg" class="card-img-top" alt="...">
+    <div class="card-body">
+        (286 YORUM) 5 ⭐
+      <h6 class="card-title">Sac Böreği</h6>
+    
+    </div>
+  </div>
+   <div class="card">
+    <img src="kiymali-su-boreg.jpg" class="card-img-top" alt="...">
+    <div class="card-body">
+        (453 YORUM) 3.6⭐
+      <h6 class="card-title">Kıymalı Su Böreği</h6>
+    
+    </div>
+  </div>
+</div>
+    </div>
+</div>
+
+<div class="container mt-4">
+
+    <div class="row">
+        <div class="card-deck">
+  <div class="card col-mb-4">
+    <img src="tavuklu-borek.jpg" class="card-img-top" alt="..." >
+    <div class="card-body">
+        (54 YORUM) 2.5⭐
+      <h6 class="card-title">Tavuklu Börek</h6>
+    </div>
+  </div>
+  <div class="card">
+    <img src="ispanakli-krep-borek.jpg" class="card-img-top" alt="...">
+    <div class="card-body">
+        (752 YORUM) 3.7⭐
+      <h6 class="card-title">Ispanaklı Krep Börek</h6>
+    </div>
+  </div>
+  <div class="card">
+    <img src="yesil-mercimeklib.jpg" class="card-img-top" alt="...">
+    <div class="card-body">
+        (726 YORUM) 4.4⭐
+      <h6 class="card-title">Yeşil Mercimekli Börek</h6>
+    </div>
+  </div>
+    <div class="card">
+    <img src="tencereboregı.jpg" class="card-img-top" alt="...">
+    <div class="card-body">
+        (139 YORUM) 3.5⭐
+      <h6 class="card-title">Tencere Böreği</h6>
+    
+    </div>
+  </div>
+   <div class="card">
+    <img src="peynirli-borek.jpg" class="card-img-top" alt="...">
+    <div class="card-body">
+        (4399 YORUM) 5 ⭐
+      <h6 class="card-title">Peynirli Börek</h6>
+    
+    </div>
+  </div>
+</div>
+    </div>
+</div>
+
+
+<div class="container mt-4" style="max-width: 1000px;">
+    <div>
+        <h4 style="color: orange;">Videolarımız</h4>
+    </div>
+    <div class="row no-gutters">
+        
+        <div class="col-3 px-1">
+            <div class="embed-responsive shadow-sm rounded-lg bg-dark" style="padding-top: 150%;"> <!-- 150% dikey uzunluğu sabitler -->
+                <video class="embed-responsive-item" controls style="object-fit: cover;">
+                    <source src="videoplayback (26).mp4" type="video/mp4">
+                </video>
+            </div>
+        </div>
+
+        <div class="col-3 px-1">
+            <div class="embed-responsive shadow-sm rounded-lg bg-dark" style="padding-top: 150%;">
+                <video class="embed-responsive-item" controls style="object-fit: cover;">
+                    <source src="videoplayback (27).mp4" type="video/mp4">
+                </video>
+            </div>
+        </div>
+
+        <div class="col-3 px-1">
+            <div class="embed-responsive shadow-sm rounded-lg bg-dark" style="padding-top: 150%;">
+                <video class="embed-responsive-item" controls style="object-fit: cover;">
+                    <source src="videoplayback (28).mp4" type="video/mp4">
+                </video>
+            </div>
+        </div>
+
+        <div class="col-3 px-1">
+            <div class="embed-responsive shadow-sm rounded-lg bg-dark" style="padding-top: 150%;">
+                <video class="embed-responsive-item" controls style="object-fit: cover;">
+                    <source src="videoplayback (29).mp4" type="video/mp4">
+                </video>
+            </div>
+        </div>
+    </div>
+</div>
+
+  <div class="container mt-4">
+ <div style="color: orange;" class="mb-4">
+  </div>
+    <div class="row">
+        <div class="card-deck">
+  <div class="card col-mb-4">
+    <img src="pratıkacma.jpg" class="card-img-top" alt="..." >
+    <div class="card-body">
+        (127 YORUM) 4.5⭐
+      <h6 class="card-title">Pratik Açma</h6>
+    </div>
+  </div>
+  <div class="card">
+    <img src="simit-borek.jpg" class="card-img-top" alt="...">
+    <div class="card-body">
+        (14 YORUM) 1.5⭐
+      <h6 class="card-title">Simit Börek</h6>
+    </div>
+  </div>
+  <div class="card">
+    <img src="galetaunluacma.jpg" class="card-img-top" alt="...">
+    <div class="card-body">
+        (1741 YORUM) 2.5⭐
+      <h6 class="card-title">Galeta Unlu Açma</h6>
+    </div>
+  </div>
+    <div class="card">
+    <img src="galetaborek.jpg" class="card-img-top" alt="...">
+    <div class="card-body">
+        (205 YORUM) 4 ⭐
+      <h6 class="card-title">Galeta Unlu Poğaça</h6>
+    
+    </div>
+  </div>
+   <div class="card">
+    <img src="mahlepli-tuzluk.jpg" class="card-img-top" alt="...">
+    <div class="card-body">
+        (835 YORUM) 4 ⭐
+      <h6 class="card-title">Tuzlu Kurabiye</h6>
+    
+    </div>
+  </div>
+</div>
+    </div>
+</div>
+
+
+  <div class="container mt-4">
+    <div class="row">
+        <div class="card-deck">
+  <div class="card col-mb-4">
+    <img src="tuzlu-yildizlı kurabıye.jpg" class="card-img-top" alt="..." >
+    <div class="card-body">
+        (159 YORUM) 3.3⭐
+      <h6 class="card-title">Tuzlu Yıldızlı Kurabiye</h6>
+    </div>
+  </div>
+  <div class="card">
+    <img src="susamlikurabıye.jpg" class="card-img-top" alt="...">
+    <div class="card-body">
+        (194 YORUM) 2.5⭐
+      <h6 class="card-title">Susamlı Kurabiye</h6>
+    </div>
+  </div>
+  <div class="card">
+    <img src="tuzlu-kek.jpg" class="card-img-top" alt="...">
+    <div class="card-body">
+        (148 YORUM) 2.5⭐
+      <h6 class="card-title">Tuzlu Kek</h6>
+    </div>
+  </div>
+    <div class="card">
+    <img src="kasar-peynirlikurabı.jpg" class="card-img-top" alt="...">
+    <div class="card-body">
+        (20 YORUM) ⭐
+      <h6 class="card-title">Kaşar Peynirli Kurabiye</h6>
+    
+    </div>
+  </div>
+   <div class="card">
+    <img src="tuzlubıskut.jpg" class="card-img-top" alt="...">
+    <div class="card-body">
+        (86 YORUM) 3.1 ⭐
+      <h6 class="card-title">Kremalı ve Zeytin Ezmeli Kurabiye</h6>
+    
+    </div>
+  </div>
+</div>
+    </div>
+</div>
+
+
+
+
+
+
+
+
+    <script src="https://cdn.jsdelivr.net/npm/jquery@3.5.1/dist/jquery.slim.min.js"
+        integrity="sha384-DfXdz2htPH0lsSSs5nCTpuj/zy4C+OGpamoFVy38MVBnE+IbbVYUew+OrCXaRkfj"
+        crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/popper.js@1.16.1/dist/umd/popper.min.js"
+        integrity="sha384-9/reFTGAW83EW2RDu2S0VKaIzap3H66lZH81PoYlFhbGU+6BZp6G7niu735Sk7lN"
+        crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/js/bootstrap.min.js"
+        integrity="sha384-+sLIOodYLS7CIrQpBjl+C7nPvqq+FbNUBDunl/OZv93DB7Ln/533i8e/mZXLi/P+"
+        crossorigin="anonymous"></script>
+</body>
+</html>
